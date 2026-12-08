@@ -1,4 +1,6 @@
-Ippo full GitHub ready code! Idha direct ah copy panni GitHub la pota podhum! 🔥
+c project link:
+https://onecompiler.com/c/45bdeanhm
+
 
 ### 📁 Repo Name:
 `recipe-idea-finder`
